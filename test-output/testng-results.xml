@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T21:34:05 IST" name="Suite" finished-at="2026-03-09T21:34:22 IST" duration-ms="16802">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T21:34:05 IST" name="Test" finished-at="2026-03-09T21:34:22 IST" duration-ms="16802">
+      <class name="test.Checkout_test">
+        <test-method signature="test()[pri:0, instance:test.Checkout_test@9d5509a]" started-at="2026-03-09T21:34:19 IST" name="test" finished-at="2026-03-09T21:34:19 IST" duration-ms="882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- test.Checkout_test -->
+      <class name="test.Cart_test">
+        <test-method signature="test()[pri:0, instance:test.Cart_test@6f03482]" started-at="2026-03-09T21:34:14 IST" name="test" finished-at="2026-03-09T21:34:19 IST" duration-ms="4270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- test.Cart_test -->
+      <class name="test.testLogin">
+        <test-method is-config="true" signature="load()[pri:0, instance:test.testLogin@77c2494c]" started-at="2026-03-09T21:34:05 IST" name="load" finished-at="2026-03-09T21:34:08 IST" duration-ms="2954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- load -->
+        <test-method signature="test1()[pri:1, instance:test.testLogin@77c2494c]" started-at="2026-03-09T21:34:08 IST" name="test1" finished-at="2026-03-09T21:34:12 IST" duration-ms="3666" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="close()[pri:0, instance:test.testLogin@77c2494c]" started-at="2026-03-09T21:34:19 IST" name="close" finished-at="2026-03-09T21:34:22 IST" duration-ms="2405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- test.testLogin -->
+      <class name="test.Product_test">
+        <test-method signature="test()[pri:0, instance:test.Product_test@185a6e9]" started-at="2026-03-09T21:34:12 IST" name="test" finished-at="2026-03-09T21:34:14 IST" duration-ms="2563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- test.Product_test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
